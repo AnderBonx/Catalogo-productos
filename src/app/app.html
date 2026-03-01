@@ -1,0 +1,13 @@
+<router-outlet></router-outlet>
+
+<section>
+  <app-form-products (agregar)="agregar($event)">
+  </app-form-products>
+</section>
+
+<section>
+  <app-products 
+    [lista]="products"
+    (seleccionar)="deleteProduct($event)">
+  </app-products>
+</section>
